@@ -88,7 +88,7 @@ require('dashboard').setup({
 
     footer = {
       '',
-      'NOCERE',
+      'nocere.dev',
     },
   },
 })
